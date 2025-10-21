@@ -1,0 +1,30 @@
+.App {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.add-form input, .add-form button {
+  margin: 5px;
+  padding: 10px;
+}
+
+.product-table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+.product-table th, .product-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.product-table th {
+  background: #007bff;
+  color: white;
+}
+
+.add-form {
+  margin-bottom: 20px;
+}
